@@ -1,2 +1,2 @@
-# Strudent_Management
+# Strudent_CRUD
 Student insertion and deletion 
